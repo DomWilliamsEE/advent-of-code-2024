@@ -1,0 +1,1 @@
+solutions/aoc-2026-04/src/lib.rs
