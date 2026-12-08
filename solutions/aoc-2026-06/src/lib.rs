@@ -367,4 +367,3 @@ impl Graph {
         layout[&dest_node]
     }
 }
-
